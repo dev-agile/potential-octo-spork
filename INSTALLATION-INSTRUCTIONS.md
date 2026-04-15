@@ -7,7 +7,7 @@ git clone https://github.com/TEST/TEST-erp-crm.git
 ```
 
 ```bash
-cd TEST-erp-crm
+cd crs-erp-crm
 ```
 
 #### Step 2: Create Your MongoDB Account and Database Cluster
